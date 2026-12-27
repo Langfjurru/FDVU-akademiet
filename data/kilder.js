@@ -1,0 +1,43 @@
+window.KILDER = {
+plan:['Fagskolen Innlandet – FTB08N, høst 2026','https://studiekatalog.edutorium.no/fagskolen-innlandet/nb/program/FTB08N/2026-host','Studieplan: emner, studiemodell og læringsutbytte'],
+skole:['Fagskolen Innlandet – FDVU-ingeniør','https://www.fagskolen-innlandet.no/utdanninger/fdvu-ingenior','Utdanningsside / opptak 2027'],
+pensum:['Fagskolen Innlandet – pensumlitteratur','https://www.fagskolen-innlandet.no/for-studenter/nettbaserte-studier-med-samlinger-pa-gjovik/pensumlitteratur','Offentlig inngang til pensumlister'],
+budsjett:['Altinn – Lag nødvendige oppstartsbudsjetter','https://info.altinn.no/starte-og-drive/starte/for-oppstart/lag-nodvendige-oppstartsbudsjetter','Drifts-, investerings- og likviditetsbudsjett'],
+lonn:['Altinn – Hva koster en arbeidstaker','https://info.altinn.no/starte-og-drive/arbeidsforhold/ansettelse/hva-koster-en-arbeidstaker/','Eksempel og kostnadskomponenter'],
+forretning:['Altinn – Forretningsplan','https://info.altinn.no/starte-og-drive/starte/for-oppstart/forretningsplan/','Marked, budsjett og forretningsmodell'],
+aml:['Arbeidstilsynet – Arbeidsmiljøloven (lov 17.06.2005 nr. 62)','https://www.arbeidstilsynet.no/regelverk/lover/arbeidsmiljoloven--aml/','Kap. 2–4, 14; les relevante bestemmelser'],
+avtale:['Arbeidstilsynet – Arbeidsavtale','https://www.arbeidstilsynet.no/lonn-og-ansettelse/arbeidsavtale/','Krav til skriftlig avtale og innhold'],
+hms:['Arbeidstilsynet – Internkontrollforskriften (FOR-1996-12-06-1127)','https://www.arbeidstilsynet.no/regelverk/forskrifter/internkontrollforskriften','§ 5: systematikk, dokumentasjon og ansvar'],
+risiko:['Arbeidstilsynet – Risikovurdering','https://www.arbeidstilsynet.no/hms/risikovurdering/','Kartlegging, tiltak og oppfølging'],
+sha:['Arbeidstilsynet – Byggherreforskriften (FOR-2009-08-03-1028)','https://www.arbeidstilsynet.no/regelverk/forskrifter/byggherreforskriften/','§§ 5, 7–8, 17–18'],
+hmssha:['Arbeidstilsynet – Forskjellen på HMS og SHA','https://www.arbeidstilsynet.no/hms/hms-i-bygg-og-anlegg/forskjellen-pa-hms-og-sha/','Roller og plan'],
+anskaff:['DFØ – Anskaffelsesprosessen','https://www.anskaffelser.no/anskaffelsesprosessen-hvordan-gjore-en-anskaffelse','Behov, konkurranse, oppfølging og gevinst'],
+kontrakt:['DFØ – Kontraktsoppfølging','https://www.anskaffelser.no/veileder-om-beste-praksis-kontraktsoppfolging/4-kontraktsoppfolging','Oppfølging i avtaleperioden'],
+kriterier:['DFØ – Tildelingskriterier','https://www.anskaffelser.no/anskaffelsesprosessen-hvordan-gjore-en-anskaffelse/tildelingskriterier','Krav, kriterier, klima og miljø; sjekk gjeldende regelverk'],
+lcc:['DFØ – Livssykluskostnader – BAE','https://www.anskaffelser.no/kategorispesifikk-veiledning/bygg-anlegg-og-eiendom-bae/livssykluskostnader-bae','Kostnadsposter og bruk i prosjekt'],
+ns3454:['Standard Norge – NS 3454:2013 (trukket tilbake)','https://standard.no/fagomrader/barekraftige-bygg-og-anlegg/barekraftige-byggverk--rammeverk-for-vurdering-av-bygg-og-anlegg/livssykluskostnader-for-byggverk---ns-3454/','Erstattet 2023 av NS-EN 16627:2015; åpen omtale, standard krever tilgang'],
+ns3453:['Standard Norge – NS 3453:2016','https://standard.no/fagomrader/ns-3420-/spesifikasjon-av-kostnader-i-et-byggeprosjekt/','Kostnadsspesifikasjon; åpen omtale, standard krever tilgang'],
+tilstand:['Standard Norge – NS 3424:2012','https://standard.no/fagomrader/teknisk-tilstandsanalyse-av-bolig---ns-3600/bedre-tilstandsanalyser-med-ns-3424/','Tilstandsgrader og metode, åpen omtale; standard krever tilgang'],
+vern:['Standard Norge – NS-EN 16096:2012','https://standard.no/fagomrader/teknisk-tilstandsanalyse-av-bolig---ns-3600/tilstandsanalyse-av-fredete-og-verneverdige-bygninger--ns-en-16096/','Tilstandsanalyse av fredete/verneverdige bygninger; åpen omtale, standard krever tilgang'],
+renhold:['Standard Norge – NS-INSTA 800-1:2018 og 800-2:2018','https://standard.no/fagomrader/renhold/rengjoringskvalitet/','Kvalitetsbedømming, åpen omtale; standard krever tilgang'],
+gdpr:['Datatilsynet – dataminimering','https://www.datatilsynet.no/rettigheter-og-plikter/personvernprinsippene/grunnleggende-personvernprinsipper/dataminimering/','Personvernforordningen art. 5; personopplysningsloven'],
+avfall:['Miljødirektoratet – avfallstyper og krav til utsortering','https://www.miljodirektoratet.no/ansvarsomrader/avfall/avfallshandtering/utsortering-og-materialgjenvinning-av-avfall-virksomheter/avfallstyper-og-krav-til-utsortering/','Avfallsforskriften kap. 10a, sortering i drift'],
+tek:['DiBK – TEK17 (FOR-2017-06-19-840) med veiledning','https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17','Krav til bygg; kap. 4, 9, 11, 12, 13 og 14 etter relevans'],
+fdv:['DiBK – TEK17 § 4-1','https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/4/4-1','Dokumentasjon for driftsfasen'],
+eier:['DiBK – TEK17 § 4-2','https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/4/4-2','Eiers oppbevaring av dokumentasjon'],
+sak:['DiBK – SAK10 (FOR-2010-03-26-488)','https://www.dibk.no/regelverk/sak','Søknad, ansvar, dokumentasjon'],
+eksist:['DiBK – Arbeid på eksisterende bygg','https://www.dibk.no/bygge-eller-endre/arbeid-pa-eksisterende-bygg','Kategorier tiltak og søknadsvurdering'],
+bruk:['DiBK – Bruksendring','https://www.dibk.no/bygge-eller-endre/arbeid-pa-eksisterende-bygg/bruksendring/','Godkjent bruk og søknadsplikt'],
+ombruk:['DiBK – TEK17 § 9-7','https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/9/9-7/','Kartlegging, rapportering, ombruk'],
+sort:['DiBK – TEK17 § 9-8','https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/9/9-8/','Avfallssortering for tiltak omfattet av § 9-6'],
+prosjekt:['Digdir – Prosjektveiviseren','https://prosjektveiviseren.digdir.no/','Faser, beslutningspunkter og roller'],
+konsept:['Digdir – Konseptfasen','https://prosjektveiviseren.digdir.no/prosjektfasene/hva-er-konseptfasen/14','Behov, alternativer og anbefaling'],
+planlegg:['Digdir – Planleggingsfasen','https://prosjektveiviseren.digdir.no/prosjektfasene/hva-er-planleggingsfasen/26','Organisering, styring, nytte'],
+gevinst:['Digdir – Realiseringsfasen','https://prosjektveiviseren.digdir.no/prosjektfasene/hva-er-realiseringsfasen/64','Effekter og linjeansvar'],
+klar:['Språkrådet – Kort om klarspråk','https://sprakradet.no/klarsprak/kunnskap-om-klarsprak/kort-om-klarsprak/','Målgruppe, struktur og brukbarhet'],
+skriv:['Søk & skriv – verktøykasse for studenter','https://www.sokogskriv.no/','Skriving, litteratursøk og referanser']
+};
+window.EMNER=[];
+window.m=(q,a,b,c,correct,exp)=>({type:'choice',q,options:[a,b,c],correct,exp});
+window.o=(q,exp,criteria)=>({type:'open',q,exp,criteria});
+window.lektion=(id,title,minutes,extra,goals,body,sources,map,questions,deep)=>({id,title,minutes,extra,goals,body,sources,map,questions,deep});

@@ -1,0 +1,26 @@
+{
+  "navn": "Campus Fjellvik – undervisningsbygg Nordlys",
+  "fiktivt": true,
+  "byggeår": 1998,
+  "BTA_m2": 6000,
+  "NTA_m2": 4500,
+  "oppvarmet_BRA_m2": 5500,
+  "brukere": 900,
+  "personkapasitet": 1000,
+  "energi_kWh_aar": 1100000,
+  "energipris_kr_kWh_real": 1.20,
+  "analyseaar": 20,
+  "realrente": 0.04,
+  "alternativer": [
+    {"id":"A","beskrivelse":"Sikre drift med minimumstiltak","investering_kr":4000000,"aarlig_FDVE_kr":2050000,"utskifting_aar10_kr":2400000,"restverdi_aar20_kr":0},
+    {"id":"B","beskrivelse":"Trinnvis rehabilitering","investering_kr":14000000,"aarlig_FDVE_kr":1250000,"utskifting_aar10_kr":1000000,"restverdi_aar20_kr":1000000},
+    {"id":"C","beskrivelse":"Omfattende rehabilitering og transformasjon","investering_kr":23000000,"aarlig_FDVE_kr":850000,"utskifting_aar10_kr":500000,"restverdi_aar20_kr":3000000}
+  ],
+  "tilstand": [
+    {"objekt":"Tak T01","observasjon":"Lokale lekkasjer, misfarging","forelopig_TG":3,"undersokelse":"Fuktutredning og avdekking"},
+    {"objekt":"Ventilasjon V01","observasjon":"Slitte vifter, klager ved full bruk","forelopig_TG":2,"undersokelse":"Luftmengde, funksjon og måledata"},
+    {"objekt":"Belysning E01","observasjon":"Ujevn lysstyring og eldre armatur","forelopig_TG":2,"undersokelse":"Lysmålinger, el-faglig vurdering"},
+    {"objekt":"Dører D01","observasjon":"120 dører, 80 vurderes som kandidater til ombruk","forelopig_TG":1,"undersokelse":"Brann-, lyd-, tilgjengelighetskrav og dokumentasjon"}
+  ],
+  "drift": {"arbeidsordre_termin":120,"innen_frist":102,"avfall_kg":10000,"utsortert_kg":7200,"renhold_m2":4500,"produktivitet_m2_per_time":300,"timesats_kr":420,"renholdsdager":220}
+}

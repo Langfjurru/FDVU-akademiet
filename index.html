@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173e3a">
+<title>FDVU-akademiet | Selvstudium</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="data/kilder.js"></script>
+<script defer src="emner/01-lom.js"></script><script defer src="emner/02-forvaltning.js"></script><script defer src="emner/03-drift.js"></script><script defer src="emner/04-kommunikasjon.js"></script><script defer src="emner/05-vedlikehold.js"></script><script defer src="emner/06-utvikling.js"></script><script defer src="emner/07-hovedprosjekt.js"></script><script defer src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Hopp til innhold</a>
+<header class="top"><a href="#oversikt" class="brand"><span class="brand-mark" aria-hidden="true">FD</span><span>FDVU<span class="brand-accent">akademiet</span><small>Selvstudium · FTB08N</small></span></a><button id="nav-toggle" aria-expanded="false" aria-controls="nav" class="mobile-menu">☰ Meny</button><nav id="nav" aria-label="Hovedmeny"><a href="#oversikt">Kursoversikt</a><a href="#case">Campuscase</a><a href="#dekning">Læringsutbytte</a><a href="#prosjekt">Hovedprosjekt</a><a href="#kilder">Kilder</a><button class="subtle" id="settings">Fremdrift</button></nav></header>
+<div id="storage-alert" role="alert" hidden></div>
+<main id="main" tabindex="-1"></main>
+<footer><span>FDVU-akademiet · Uavhengig selvstudium</span><span>Studieplan høst 2026 · kontrollert 27.12.2026</span></footer>
+<dialog id="progress-dialog"><form method="dialog"><button class="close" aria-label="Lukk dialog">×</button></form><h2>Din fremdrift</h2><p>Lagres lokalt på denne enheten og i denne nettleseren. Ingen konto eller synkronisering.</p><div id="progress-summary"></div><button id="export">Eksporter fremdrift (JSON)</button><label class="file-label">Importer fremdrift <input id="import" type="file" accept=".json,application/json"></label><p class="muted">Import erstatter lagret fremdrift etter bekreftelse. Eksport inneholder også egne svar; del den ikke dersom svarene inneholder private opplysninger.</p><button class="danger" id="reset">Nullstill fremdrift</button><p id="progress-msg" role="status"></p></dialog>
+<noscript>Dette kurset krever JavaScript for quiz og progresjonslagring.</noscript>
+</body></html>
