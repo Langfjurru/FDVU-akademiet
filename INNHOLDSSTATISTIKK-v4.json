@@ -1,0 +1,72 @@
+[
+  {
+    "emne": "LØM-emnet",
+    "moduler": 6,
+    "v3ord": 4004,
+    "nyeord": 2668,
+    "leseokter": 24,
+    "kontrollsporsmal": 72,
+    "arbeidskrav": 6,
+    "arbeidssporsmal": 90
+  },
+  {
+    "emne": "Forvaltning av eiendom",
+    "moduler": 5,
+    "v3ord": 3276,
+    "nyeord": 1687,
+    "leseokter": 20,
+    "kontrollsporsmal": 60,
+    "arbeidskrav": 5,
+    "arbeidssporsmal": 75
+  },
+  {
+    "emne": "Drift av eiendom",
+    "moduler": 4,
+    "v3ord": 2576,
+    "nyeord": 1786,
+    "leseokter": 17,
+    "kontrollsporsmal": 51,
+    "arbeidskrav": 4,
+    "arbeidssporsmal": 60
+  },
+  {
+    "emne": "Kommunikasjon 2",
+    "moduler": 4,
+    "v3ord": 2574,
+    "nyeord": 1224,
+    "leseokter": 16,
+    "kontrollsporsmal": 48,
+    "arbeidskrav": 4,
+    "arbeidssporsmal": 60
+  },
+  {
+    "emne": "Vedlikehold og rehabilitering av eiendom",
+    "moduler": 5,
+    "v3ord": 3370,
+    "nyeord": 1567,
+    "leseokter": 20,
+    "kontrollsporsmal": 60,
+    "arbeidskrav": 5,
+    "arbeidssporsmal": 75
+  },
+  {
+    "emne": "Utvikling av eiendom",
+    "moduler": 5,
+    "v3ord": 3155,
+    "nyeord": 1434,
+    "leseokter": 20,
+    "kontrollsporsmal": 60,
+    "arbeidskrav": 5,
+    "arbeidssporsmal": 75
+  },
+  {
+    "emne": "Hovedprosjekt",
+    "moduler": 4,
+    "v3ord": 2603,
+    "nyeord": 1180,
+    "leseokter": 16,
+    "kontrollsporsmal": 48,
+    "arbeidskrav": 4,
+    "arbeidssporsmal": 60
+  }
+]
